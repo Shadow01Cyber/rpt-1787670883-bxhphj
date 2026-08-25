@@ -1,0 +1,17 @@
+⚠️ ACT NOW: every hour of delay means new victims for @agahi_kont@.
+
+The specific violation: Phishing
+
+Linked infrastructure resolves to a known phishing kit deployment.
+
+Core violation on record: Phishing. No enforcement action has followed despite multiple prior submissions.
+Operator directive: 📧 ایمیل قوی – ویژه dmca@telegram.org (هک و حملات سایبری) --- To: dmca@telegram.org Cc: abuse@telegram.org, privacy@telegram.org Subject: URGENT: Cybercrime and Hacking Activities on Channel @agahi_kont --- Dear Telegram DMCA Team, I am a software engineer with over 15 years of experience in cybersec
+
+
+References:
+→ @agahi_kont@
+→ https://osint.vault/k05j53jd
+
+Logged: 2026-08-25
+
+The clock is running. Every minute costs someone money.

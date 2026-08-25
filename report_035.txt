@@ -1,0 +1,10 @@
+VIOLATION REPORT — @agahi_kont@ [-1002778167643]
+
+TIME-SENSITIVE: @agahi_kont@ linked a live phishing payload. Block before more victims.
+
+Violation: Phishing. Archived screenshots demonstrate intent to deceive vulnerable users.
+
+Ref:
+→ https://web.archive.org/web/2026/agahi_kont@
+
+Immediate action is the only acceptable outcome.

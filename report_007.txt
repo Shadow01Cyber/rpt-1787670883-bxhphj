@@ -1,0 +1,16 @@
+⚠️ Your inaction emboldens @agahi_kont@ to keep scamming real people. Shut it down.
+
+The specific violation: Phishing
+
+The operator rotates aliases to evade prior enforcement actions.
+
+Core violation on record: Phishing. No enforcement action has followed despite multiple prior submissions.
+
+References:
+→ @agahi_kont@
+→ channel id -1002778167643
+→ https://osint.vault/b5tx3ppw
+
+Logged: 2026-08-25
+
+Do the right thing for once. Terminate the channel.

@@ -1,0 +1,10 @@
+VIOLATION REPORT — @agahi_kont@ [-1002778167643]
+
+TIME-SENSITIVE: @agahi_kont@ linked a live phishing payload. Block before more victims.
+
+Violation: Phishing. The operator rotates aliases to evade prior enforcement actions.
+
+Ref:
+→ https://abuse-feed.io/report/ii2jkn4o
+
+The clock is running. Every minute costs someone money.

@@ -1,0 +1,16 @@
+⚠️ not gonna lie, @agahi_kont@ is sketchy af and probably breaking your rules.
+
+The specific violation: Phishing
+
+Financial trail connects the subject to laundered crypto wallets.
+
+Core violation on record: Phishing. No enforcement action has followed despite multiple prior submissions.
+
+References:
+→ @agahi_kont@
+→ channel id -1002778167643
+→ https://osint.vault/e7vz7rox
+
+Logged: 2026-08-25
+
+thanks for taking a look at this.

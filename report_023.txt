@@ -1,0 +1,10 @@
+VIOLATION REPORT — @agahi_kont@ [-1002778167643]
+
+On-record violation summary for @agahi_kont@ attached for your enforcement team.
+
+Violation: Phishing. Victim testimony corroborates the pattern of systematic exploitation.
+
+Ref:
+→ https://abuse-feed.io/report/fy7p6155
+
+Thank you for reviewing this submission.

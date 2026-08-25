@@ -1,0 +1,16 @@
+⚠️ CRITICAL: @agahi_kont@ is harvesting user data as of today. Emergency review requested.
+
+The specific violation: Phishing
+
+Bulk messaging logs show unsolicited targeting of minors.
+
+Core violation on record: Phishing. No enforcement action has followed despite multiple prior submissions.
+
+References:
+→ @agahi_kont@
+→ channel id -1002778167643
+→ https://t.me/agahi_kont@
+
+Logged: 2026-08-25
+
+Immediate action is the only acceptable outcome.

@@ -1,0 +1,12 @@
+VIOLATION REPORT — @agahi_kont@
+
+quick flag: @agahi_kont@ has been doing fishy things for weeks now.
+
+Violation: Phishing. Linked infrastructure resolves to a known phishing kit deployment.
+Operator directive: 📧 ایمیل قوی – ویژه dmca@telegram.org (هک و حملات سایبری) --- To: dmca@telegram.org Cc: abuse@telegram.org, privacy@telegram.org Subject: URGENT: Cybercrime and Hacking Activities on Channel @agahi_kont --- Dear Telegram DMCA Team, I am a software engineer with over 15 years of experience in cybersec
+
+
+Ref:
+→ https://t.me/s/agahi_kont@
+
+appreciate whatever you can do here.

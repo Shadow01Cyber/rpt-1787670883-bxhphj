@@ -1,0 +1,10 @@
+VIOLATION REPORT — @agahi_kont@ [-1002778167643]
+
+Evidence package compiled against @agahi_kont@ is summarized below.
+
+Violation: Phishing. Automated fingerprinting links this handle to a known abuse cluster.
+
+Ref:
+→ https://t.me/agahi_kont@
+
+Please advise on the outcome of your investigation.
